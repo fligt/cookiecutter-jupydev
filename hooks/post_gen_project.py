@@ -9,6 +9,12 @@ def main() -> None:
         check=True,
     )
     
+    # create jupydev project kernel (not sure if this works for us) 
+    subprocess.run( 
+        ["uv", "run", "ipython", "kernel", "install",  "--user", "--env", "VIRTUAL_ENV", "$(pwd)/.venv", "--name=jupydev"], 
+        check=True, 
+    )
+    
     # also initialize git  
     subprocess.run(
         ["git", "init", "-b", "master"], 
