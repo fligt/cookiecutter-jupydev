@@ -24,4 +24,4 @@ website:
   sidebar:
     style: floating
     contents: auto
-  page-footer: "{% now 'local', '%Y' %} Rijkserfgoedlaboratorium Amsterdam | made with jupydev"
+  page-footer: "Made with [jupydev](https://github.com/fligt/cookiecutter-jupydev) | {% now 'local', '%Y' %} Rijkserfgoedlaboratorium Amsterdam"
